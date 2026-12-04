@@ -1,8 +1,8 @@
 # cenpo-data
 
-[CenPo](https://cenpo.com) xəritəsini quran pipeline-in xam girişləri: 16 fayl, 149 MB. Fayllar mənbələrdən endirildiyi kimidir; yalnız `dsk/api/` cədvəlləri DSK API-sinin JSON cavabının CSV formasıdır, rəqəmlər dəyişməyib. Kod və emal: [CENPO-CenterOfPower/cenpo](https://github.com/CENPO-CenterOfPower/cenpo).
+[CenPo](https://cenpo.com) xəritəsini quran pipeline-in xam girişləri: 19 fayl, 149 MB. Fayllar mənbələrdən endirildiyi kimidir; yalnız `dsk/api/` cədvəlləri DSK API-sinin JSON cavabının CSV formasıdır (bəzilərindən yalnız lazım olan illər və ya sətirlər götürülüb, aşağıda), rəqəmlər dəyişməyib. Kod və emal: [CENPO-CenterOfPower/cenpo](https://github.com/CENPO-CenterOfPower/cenpo).
 
-*Raw inputs of the CenPo map pipeline: unmodified copies of their sources (the two `dsk/api/` tables are the DSK API's JSON written as CSV, values unchanged). Each file keeps its source's licence.*
+*Raw inputs of the CenPo map pipeline: unmodified copies of their sources (the `dsk/api/` tables are the DSK API's JSON written as CSV, some cut to the years or rows used, values unchanged). Each file keeps its source's licence.*
 
 ## İstifadə
 
@@ -16,7 +16,7 @@ python3 pipeline/fetch_raw.py
 
 Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/<commit>/<yol>`. Son versiya (v3) commit-i `bf866ed053fbfe6acd893d8d941ba89441fba0bc`-dir, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/bf866ed053fbfe6acd893d8d941ba89441fba0bc/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
 
-## Fayllar (v3, 04.12.2026)
+## Fayllar (v4, 04.12.2026)
 
 | Yol | Ölçü | Mənbə | Versiya | Lisenziya |
 |---|---|---|---|---|
@@ -33,6 +33,9 @@ Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data
 | [`dsk/2_4en.xls`](dsk/2_4en.xls) | 0.1 MB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, cədvəl 2.4](https://www.stat.gov.az/source/demoqraphy/ap/) | 01.01.2026 | DSK-nın istifadə şərtləri |
 | [`dsk/api/DT_AB_080.csv`](dsk/api/DT_AB_080.csv) | 7.3 KB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, açıq data API, cədvəl DT_AB_080 (orta aylıq nominal əmək haqqı)](https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=DT_AB_080&lang=az) | 2015–2025 | CC0 (opendata.az) |
 | [`dsk/api/DT_AB_076.csv`](dsk/api/DT_AB_076.csv) | 5.5 KB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, açıq data API, cədvəl DT_AB_076 (işsizlik səviyyəsi)](https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=DT_AB_076&lang=az) | 2015–2025 | CC0 (opendata.az) |
+| [`dsk/api/DT_BA_362.csv`](dsk/api/DT_BA_362.csv) | 9.7 KB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, açıq data API, cədvəl DT_BA_362 (əhalinin gəlirləri, min manat)](https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=DT_BA_362&lang=az) | 2015–2025 (API-də 2003-dən) | CC0 (opendata.az) |
+| [`dsk/api/DT_BG_025.csv`](dsk/api/DT_BG_025.csv) | 8.5 KB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, açıq data API, cədvəl DT_BG_025 (pərakəndə ticarət dövriyyəsi, min manat)](https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=DT_BG_025&lang=az) | 2015–2025 (API-də 1991-dən) | CC0 (opendata.az) |
+| [`dsk/api/DT_BE_039-118_002001.csv`](dsk/api/DT_BE_039-118_002001.csv) | 9.3 KB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, açıq data API, cədvəllər DT_BE_039–DT_BE_118 (ərazilər üzrə əsas kapitala investisiyalar)](https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=DT_BE_039&lang=az) | 2016–2025 | CC0 (opendata.az) |
 | [`gb/AZE-ADM2.geojson`](gb/AZE-ADM2.geojson) | 0.5 MB | [geoBoundaries (mənbə: Wikipedia)](https://www.geoboundaries.org/) | build 2023-12-12; sınaq üçün, saytda istifadə olunmur | CC BY-SA 3.0 |
 | [`etsn/azrbaycan_rayonlar.geojson`](etsn/azrbaycan_rayonlar.geojson) | 10.4 MB | [Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Geodeziya və Kartoqrafiya Agentliyi](https://opendata.az/@azerbaycan-respublikasinin-ekologiya-ve-tebii-servetler-nazirliyi/azerbaycanin-rayonlari) | 22.07.2025 | CC BY |
 | [`etsn/azrbaycann_hrlri_v_inzibati_razi_vahidlri.geojson`](etsn/azrbaycann_hrlri_v_inzibati_razi_vahidlri.geojson) | 2.0 MB | [Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Geodeziya və Kartoqrafiya Agentliyi](https://opendata.az/@azerbaycan-respublikasinin-ekologiya-ve-tebii-servetler-nazirliyi/azerbaycanin-seherleri-ve-inzibati-erazi-vahidleri) | 22.07.2025 | CC BY |
@@ -43,7 +46,11 @@ Hər fayl öz mənbəyinin lisenziyası ilədir (cədvəldə). Bu repo-nun özü
 
 `etsn/` faylları dövlətin açıq məlumat portalından (opendata.az) endirilib: rayon sərhədləri və yaşayış məntəqələri, rəsmi.
 
-`dsk/api/` faylları DSK-nın açıq data API-sindən (`https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=<cədvəl>&lang=az`) 04.12.2026-da alınıb. API JSON qaytarır; fayl onun CSV formasıdır: hər DSK bəndi üçün bir sətir (`level_1_id`, bəndin adı, 2015–2025 illəri üzrə qiymət; DSK rəqəm vermirsə xana boşdur). Rəqəmlər API-dəki kimidir.
+`dsk/api/` faylları DSK-nın açıq data API-sindən (`https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=<cədvəl>&lang=az`) 04.12.2026-da alınıb. API JSON qaytarır; fayl onun CSV formasıdır: hər DSK bəndi üçün bir sətir (`level_1_id`, bəndin adı, illər üzrə qiymət; DSK rəqəm vermirsə xana boşdur). Rəqəmlər API-dəki kimidir.
+
+- `DT_AB_080.csv`, `DT_AB_076.csv`: cədvəl bütövdür (API 2015–2025 verir).
+- `DT_BA_362.csv`, `DT_BG_025.csv`: yalnız 2015–2025 illəri götürülüb.
+- `DT_BE_039-118_002001.csv`: DSK investisiyanı hər ərazi üçün ayrıca cədvəldə verir (DT_BE_039 Bakı … DT_BE_118 Salyan: Naxçıvandan kənar 67 şəhər və rayon, 12 iqtisadi rayon və Naxçıvan MR, 80 cədvəl). Faylda hər cədvəldən bir sətir var, bənd `002001`: əsas kapitala yönəldilmiş investisiyalar, min manat. Sütunlar: `table_id`, cədvəlin adından ərazi, `level_1_id`, 2016–2025.
 
 ## Versiyalar
 
