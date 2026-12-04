@@ -14,7 +14,7 @@ cd cenpo
 python3 pipeline/fetch_raw.py
 ```
 
-Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/v1/<yol>`, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/v1/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
+Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/<commit>/<yol>`. v1 commit-i `53976a3751eb663598839baa6f85dcb4077bbdd0`-dır, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/53976a3751eb663598839baa6f85dcb4077bbdd0/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
 
 ## Fayllar (v1, 04.12.2026)
 
@@ -41,4 +41,8 @@ Sərhədlər rəsmi deyil: CenPo hazırda prototipdir.
 
 ## Versiyalar
 
-Fayl dəyişəndə və ya yeni fayl əlavə olunanda yeni tag (`v2`, `v3`) yaradılır, köhnə tag-lar silinmir. `cenpo` repo-sundakı `data/manifest.json` hansı tag-ı və hansı sha256-ları gözlədiyini göstərir.
+Hər versiya bir commit-dir. `cenpo` repo-sundakı `data/manifest.json` konkret commit-ə bağlanır (`base_url`) və hər faylın sha256-ını saxlayır, ona görə köhnə versiyalar da həmişə endirilir. Fayl dəyişəndə və ya yeni fayl əlavə olunanda yeni commit edilir və manifest yenilənir. Tarixçə yenidən yazılmır (force push yoxdur), köhnə fayllar silinmir.
+
+| Versiya | Commit | Tarix | Tərkib |
+|---|---|---|---|
+| v1 | `53976a3` | 04.12.2026 | 12 fayl, 137 MB (yuxarıdakı cədvəl) |
