@@ -1,0 +1,44 @@
+# cenpo-data
+
+[CenPo](https://cenpo.com) xəritəsini quran pipeline-in xam girişləri: 12 fayl, 137 MB. Fayllar mənbələrdən endirildiyi kimidir, heç biri dəyişdirilməyib. Kod və emal: [CENPO-CenterOfPower/cenpo](https://github.com/CENPO-CenterOfPower/cenpo).
+
+*Raw inputs of the CenPo map pipeline: unmodified copies of their sources. Each file keeps its source's licence.*
+
+## İstifadə
+
+Pipeline faylları özü endirir və hər birinin sha256-ını yoxlayır:
+
+```
+git clone https://github.com/CENPO-CenterOfPower/cenpo
+cd cenpo
+python3 pipeline/fetch_raw.py
+```
+
+Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/v1/<yol>`, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/v1/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
+
+## Fayllar (v1, 04.12.2026)
+
+| Yol | Ölçü | Mənbə | Versiya | Lisenziya |
+|---|---|---|---|---|
+| [`ne/ne_10m_admin_0_countries.geojson`](ne/ne_10m_admin_0_countries.geojson) | 13.3 MB | [Natural Earth](https://www.naturalearthdata.com/) | v5.1, nvkelso/natural-earth-vector geojson/ | İctimai mülkiyyət |
+| [`ne/ne_10m_admin_1_states_provinces.geojson`](ne/ne_10m_admin_1_states_provinces.geojson) | 40.7 MB | [Natural Earth](https://www.naturalearthdata.com/) | v5.1 | İctimai mülkiyyət |
+| [`ne/ne_10m_lakes.geojson`](ne/ne_10m_lakes.geojson) | 5.0 MB | [Natural Earth](https://www.naturalearthdata.com/) | v5.1 | İctimai mülkiyyət |
+| [`ne/ne_10m_lakes_europe.geojson`](ne/ne_10m_lakes_europe.geojson) | 1.0 MB | [Natural Earth](https://www.naturalearthdata.com/) | v5.1 | İctimai mülkiyyət |
+| [`ne/ne_10m_rivers_lake_centerlines.geojson`](ne/ne_10m_rivers_lake_centerlines.geojson) | 7.3 MB | [Natural Earth](https://www.naturalearthdata.com/) | v5.1 | İctimai mülkiyyət |
+| [`ne/ne_10m_rivers_europe.geojson`](ne/ne_10m_rivers_europe.geojson) | 2.5 MB | [Natural Earth](https://www.naturalearthdata.com/) | v5.1 | İctimai mülkiyyət |
+| [`ne/ne_10m_urban_areas.geojson`](ne/ne_10m_urban_areas.geojson) | 27.9 MB | [Natural Earth](https://www.naturalearthdata.com/) | v5.1 | İctimai mülkiyyət |
+| [`nasa/gebco_08_rev_elev_21600x10800.png`](nasa/gebco_08_rev_elev_21600x10800.png) | 18.4 MB | [NASA Visible Earth (GEBCO_08)](https://visibleearth.nasa.gov/) | 2008 | İctimai mülkiyyət |
+| [`etopo10/earth-topography-10arcmin.nc`](etopo10/earth-topography-10arcmin.nc) | 2.7 MB | [NOAA NCEI ETOPO1 · Fatiando a Terra](https://github.com/fatiando-data/earth-topography-10arcmin) | release v1 | İctimai mülkiyyət |
+| [`geonames/package/cities.json`](geonames/package/cities.json) | 17.3 MB | [GeoNames (npm cities.json 1.1.67)](https://www.geonames.org/) | 2025 | CC BY 4.0 |
+| [`dsk/2_4en.xls`](dsk/2_4en.xls) | 0.1 MB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, cədvəl 2.4](https://www.stat.gov.az/source/demoqraphy/ap/) | 01.01.2026 | DSK-nın istifadə şərtləri |
+| [`gb/AZE-ADM2.geojson`](gb/AZE-ADM2.geojson) | 0.5 MB | [geoBoundaries (mənbə: Wikipedia)](https://www.geoboundaries.org/) | build 2023-12-12; sınaq üçün, saytda istifadə olunmur | CC BY-SA 3.0 |
+
+## Lisenziyalar
+
+Hər fayl öz mənbəyinin lisenziyası ilədir (cədvəldə). Bu repo-nun özünün ayrıca lisenziyası yoxdur. İstifadə edərkən mənbəni göstərin: GeoNames (CC BY 4.0), geoBoundaries və Wikipedia (CC BY-SA 3.0), Azərbaycan Respublikasının Dövlət Statistika Komitəsi. Natural Earth, NASA Visible Earth və NOAA ETOPO dataları ictimai mülkiyyətdir.
+
+Sərhədlər rəsmi deyil: CenPo hazırda prototipdir.
+
+## Versiyalar
+
+Fayl dəyişəndə və ya yeni fayl əlavə olunanda yeni tag (`v2`, `v3`) yaradılır, köhnə tag-lar silinmir. `cenpo` repo-sundakı `data/manifest.json` hansı tag-ı və hansı sha256-ları gözlədiyini göstərir.
