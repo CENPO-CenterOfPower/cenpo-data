@@ -1,6 +1,6 @@
 # cenpo-data
 
-[CenPo](https://cenpo.com) xəritəsini quran pipeline-in xam girişləri: 12 fayl, 137 MB. Fayllar mənbələrdən endirildiyi kimidir, heç biri dəyişdirilməyib. Kod və emal: [CENPO-CenterOfPower/cenpo](https://github.com/CENPO-CenterOfPower/cenpo).
+[CenPo](https://cenpo.com) xəritəsini quran pipeline-in xam girişləri: 14 fayl, 149 MB. Fayllar mənbələrdən endirildiyi kimidir, heç biri dəyişdirilməyib. Kod və emal: [CENPO-CenterOfPower/cenpo](https://github.com/CENPO-CenterOfPower/cenpo).
 
 *Raw inputs of the CenPo map pipeline: unmodified copies of their sources. Each file keeps its source's licence.*
 
@@ -16,7 +16,7 @@ python3 pipeline/fetch_raw.py
 
 Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/<commit>/<yol>`. v1 commit-i `53976a3751eb663598839baa6f85dcb4077bbdd0`-dır, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/53976a3751eb663598839baa6f85dcb4077bbdd0/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
 
-## Fayllar (v1, 04.12.2026)
+## Fayllar (v2, 04.12.2026)
 
 | Yol | Ölçü | Mənbə | Versiya | Lisenziya |
 |---|---|---|---|---|
@@ -32,12 +32,14 @@ Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data
 | [`geonames/package/cities.json`](geonames/package/cities.json) | 17.3 MB | [GeoNames (npm cities.json 1.1.67)](https://www.geonames.org/) | 2025 | CC BY 4.0 |
 | [`dsk/2_4en.xls`](dsk/2_4en.xls) | 0.1 MB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, cədvəl 2.4](https://www.stat.gov.az/source/demoqraphy/ap/) | 01.01.2026 | DSK-nın istifadə şərtləri |
 | [`gb/AZE-ADM2.geojson`](gb/AZE-ADM2.geojson) | 0.5 MB | [geoBoundaries (mənbə: Wikipedia)](https://www.geoboundaries.org/) | build 2023-12-12; sınaq üçün, saytda istifadə olunmur | CC BY-SA 3.0 |
+| [`etsn/azrbaycan_rayonlar.geojson`](etsn/azrbaycan_rayonlar.geojson) | 10.4 MB | [Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Geodeziya və Kartoqrafiya Agentliyi](https://opendata.az/@azerbaycan-respublikasinin-ekologiya-ve-tebii-servetler-nazirliyi/azerbaycanin-rayonlari) | 22.07.2025 | CC BY |
+| [`etsn/azrbaycann_hrlri_v_inzibati_razi_vahidlri.geojson`](etsn/azrbaycann_hrlri_v_inzibati_razi_vahidlri.geojson) | 2.0 MB | [Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Geodeziya və Kartoqrafiya Agentliyi](https://opendata.az/@azerbaycan-respublikasinin-ekologiya-ve-tebii-servetler-nazirliyi/azerbaycanin-seherleri-ve-inzibati-erazi-vahidleri) | 22.07.2025 | CC BY |
 
 ## Lisenziyalar
 
-Hər fayl öz mənbəyinin lisenziyası ilədir (cədvəldə). Bu repo-nun özünün ayrıca lisenziyası yoxdur. İstifadə edərkən mənbəni göstərin: GeoNames (CC BY 4.0), geoBoundaries və Wikipedia (CC BY-SA 3.0), Azərbaycan Respublikasının Dövlət Statistika Komitəsi. Natural Earth, NASA Visible Earth və NOAA ETOPO dataları ictimai mülkiyyətdir.
+Hər fayl öz mənbəyinin lisenziyası ilədir (cədvəldə). Bu repo-nun özünün ayrıca lisenziyası yoxdur. İstifadə edərkən mənbəni göstərin: Ekologiya və Təbii Sərvətlər Nazirliyi (CC BY, opendata.az), GeoNames (CC BY 4.0), geoBoundaries və Wikipedia (CC BY-SA 3.0), Azərbaycan Respublikasının Dövlət Statistika Komitəsi. Natural Earth, NASA Visible Earth və NOAA ETOPO dataları ictimai mülkiyyətdir.
 
-Sərhədlər rəsmi deyil: CenPo hazırda prototipdir.
+`etsn/` faylları dövlətin açıq məlumat portalından (opendata.az) endirilib: rayon sərhədləri və yaşayış məntəqələri, rəsmi.
 
 ## Versiyalar
 
@@ -45,4 +47,5 @@ Hər versiya bir commit-dir. `cenpo` repo-sundakı `data/manifest.json` konkret 
 
 | Versiya | Commit | Tarix | Tərkib |
 |---|---|---|---|
-| v1 | `53976a3` | 04.12.2026 | 12 fayl, 137 MB (yuxarıdakı cədvəl) |
+| v1 | `53976a3` | 04.12.2026 | 12 fayl, 137 MB |
+| v2 | bu commit | 04.12.2026 | v1 + ETSN-in rayon sərhədləri və yaşayış məntəqələri (14 fayl, 149 MB) |
