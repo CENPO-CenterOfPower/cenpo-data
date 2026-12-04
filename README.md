@@ -1,8 +1,8 @@
 # cenpo-data
 
-[CenPo](https://cenpo.com) xəritəsini quran pipeline-in xam girişləri: 14 fayl, 149 MB. Fayllar mənbələrdən endirildiyi kimidir, heç biri dəyişdirilməyib. Kod və emal: [CENPO-CenterOfPower/cenpo](https://github.com/CENPO-CenterOfPower/cenpo).
+[CenPo](https://cenpo.com) xəritəsini quran pipeline-in xam girişləri: 16 fayl, 149 MB. Fayllar mənbələrdən endirildiyi kimidir; yalnız `dsk/api/` cədvəlləri DSK API-sinin JSON cavabının CSV formasıdır, rəqəmlər dəyişməyib. Kod və emal: [CENPO-CenterOfPower/cenpo](https://github.com/CENPO-CenterOfPower/cenpo).
 
-*Raw inputs of the CenPo map pipeline: unmodified copies of their sources. Each file keeps its source's licence.*
+*Raw inputs of the CenPo map pipeline: unmodified copies of their sources (the two `dsk/api/` tables are the DSK API's JSON written as CSV, values unchanged). Each file keeps its source's licence.*
 
 ## İstifadə
 
@@ -16,7 +16,7 @@ python3 pipeline/fetch_raw.py
 
 Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/<commit>/<yol>`. Son versiya (v2) commit-i `46bce93c9ee2647051c111f47c055a4f281f6bfb`-dir, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/46bce93c9ee2647051c111f47c055a4f281f6bfb/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
 
-## Fayllar (v2, 04.12.2026)
+## Fayllar (v3, 04.12.2026)
 
 | Yol | Ölçü | Mənbə | Versiya | Lisenziya |
 |---|---|---|---|---|
@@ -31,15 +31,19 @@ Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data
 | [`etopo10/earth-topography-10arcmin.nc`](etopo10/earth-topography-10arcmin.nc) | 2.7 MB | [NOAA NCEI ETOPO1 · Fatiando a Terra](https://github.com/fatiando-data/earth-topography-10arcmin) | release v1 | İctimai mülkiyyət |
 | [`geonames/package/cities.json`](geonames/package/cities.json) | 17.3 MB | [GeoNames (npm cities.json 1.1.67)](https://www.geonames.org/) | 2025 | CC BY 4.0 |
 | [`dsk/2_4en.xls`](dsk/2_4en.xls) | 0.1 MB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, cədvəl 2.4](https://www.stat.gov.az/source/demoqraphy/ap/) | 01.01.2026 | DSK-nın istifadə şərtləri |
+| [`dsk/api/DT_AB_080.csv`](dsk/api/DT_AB_080.csv) | 7.3 KB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, açıq data API, cədvəl DT_AB_080 (orta aylıq nominal əmək haqqı)](https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=DT_AB_080&lang=az) | 2015–2025 | CC0 (opendata.az) |
+| [`dsk/api/DT_AB_076.csv`](dsk/api/DT_AB_076.csv) | 5.5 KB | [Azərbaycan Respublikasının Dövlət Statistika Komitəsi, açıq data API, cədvəl DT_AB_076 (işsizlik səviyyəsi)](https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=DT_AB_076&lang=az) | 2015–2025 | CC0 (opendata.az) |
 | [`gb/AZE-ADM2.geojson`](gb/AZE-ADM2.geojson) | 0.5 MB | [geoBoundaries (mənbə: Wikipedia)](https://www.geoboundaries.org/) | build 2023-12-12; sınaq üçün, saytda istifadə olunmur | CC BY-SA 3.0 |
 | [`etsn/azrbaycan_rayonlar.geojson`](etsn/azrbaycan_rayonlar.geojson) | 10.4 MB | [Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Geodeziya və Kartoqrafiya Agentliyi](https://opendata.az/@azerbaycan-respublikasinin-ekologiya-ve-tebii-servetler-nazirliyi/azerbaycanin-rayonlari) | 22.07.2025 | CC BY |
 | [`etsn/azrbaycann_hrlri_v_inzibati_razi_vahidlri.geojson`](etsn/azrbaycann_hrlri_v_inzibati_razi_vahidlri.geojson) | 2.0 MB | [Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Geodeziya və Kartoqrafiya Agentliyi](https://opendata.az/@azerbaycan-respublikasinin-ekologiya-ve-tebii-servetler-nazirliyi/azerbaycanin-seherleri-ve-inzibati-erazi-vahidleri) | 22.07.2025 | CC BY |
 
 ## Lisenziyalar
 
-Hər fayl öz mənbəyinin lisenziyası ilədir (cədvəldə). Bu repo-nun özünün ayrıca lisenziyası yoxdur. İstifadə edərkən mənbəni göstərin: Ekologiya və Təbii Sərvətlər Nazirliyi (CC BY, opendata.az), GeoNames (CC BY 4.0), geoBoundaries və Wikipedia (CC BY-SA 3.0), Azərbaycan Respublikasının Dövlət Statistika Komitəsi. Natural Earth, NASA Visible Earth və NOAA ETOPO dataları ictimai mülkiyyətdir.
+Hər fayl öz mənbəyinin lisenziyası ilədir (cədvəldə). Bu repo-nun özünün ayrıca lisenziyası yoxdur. İstifadə edərkən mənbəni göstərin: Ekologiya və Təbii Sərvətlər Nazirliyi (CC BY, opendata.az), GeoNames (CC BY 4.0), geoBoundaries və Wikipedia (CC BY-SA 3.0), Azərbaycan Respublikasının Dövlət Statistika Komitəsi (`dsk/api/`: açıq data, CC0). Natural Earth, NASA Visible Earth və NOAA ETOPO dataları ictimai mülkiyyətdir.
 
 `etsn/` faylları dövlətin açıq məlumat portalından (opendata.az) endirilib: rayon sərhədləri və yaşayış məntəqələri, rəsmi.
+
+`dsk/api/` faylları DSK-nın açıq data API-sindən (`https://www.azstat.gov.az/AsisOpenDataApi/data?table_id=<cədvəl>&lang=az`) 04.12.2026-da alınıb. API JSON qaytarır; fayl onun CSV formasıdır: hər DSK bəndi üçün bir sətir (`level_1_id`, bəndin adı, 2015–2025 illəri üzrə qiymət; DSK rəqəm vermirsə xana boşdur). Rəqəmlər API-dəki kimidir.
 
 ## Versiyalar
 
