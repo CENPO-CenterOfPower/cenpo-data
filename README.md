@@ -14,7 +14,7 @@ cd cenpo
 python3 pipeline/fetch_raw.py
 ```
 
-Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/<commit>/<yol>`. v1 commit-i `53976a3751eb663598839baa6f85dcb4077bbdd0`-dır, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/53976a3751eb663598839baa6f85dcb4077bbdd0/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
+Birbaşa link: `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/<commit>/<yol>`. Son versiya (v2) commit-i `46bce93c9ee2647051c111f47c055a4f281f6bfb`-dir, məsələn `https://raw.githubusercontent.com/CENPO-CenterOfPower/cenpo-data/46bce93c9ee2647051c111f47c055a4f281f6bfb/ne/ne_10m_lakes.geojson`. Bu repo-nu klonlayıbsa: `sha256sum -c SHA256SUMS`.
 
 ## Fayllar (v2, 04.12.2026)
 
@@ -48,4 +48,4 @@ Hər versiya bir commit-dir. `cenpo` repo-sundakı `data/manifest.json` konkret 
 | Versiya | Commit | Tarix | Tərkib |
 |---|---|---|---|
 | v1 | `53976a3` | 04.12.2026 | 12 fayl, 137 MB |
-| v2 | bu commit | 04.12.2026 | v1 + ETSN-in rayon sərhədləri və yaşayış məntəqələri (14 fayl, 149 MB) |
+| v2 | `46bce93` | 04.12.2026 | v1 + ETSN-in rayon sərhədləri və yaşayış məntəqələri (14 fayl, 149 MB) |
